@@ -1,4 +1,7 @@
-"""Funcions auxiliars per transformar cadenes de text."""
+"""Funcions auxiliars per transformar cadenes de text.
+
+Aquest mòdul conté les transformacions bàsiques de la pràctica.
+"""
 # Hola
 
 def to_upper_case(string):
